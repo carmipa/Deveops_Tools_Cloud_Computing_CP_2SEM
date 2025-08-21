@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="imagem_produto" id="78021E6F-41F1-A86A-FFD3-00106B180FC6" version="3.5">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:07:20 UTC</createdTime>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>78021E6F-41F1-A86A-FFD3-00106B180FC6</designId>
+</OSDM_Design>

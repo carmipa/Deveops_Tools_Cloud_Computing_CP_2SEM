@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8BFB3FFC-6350-68A3-CB1E-98A7055B78CF" name="CLIENTES_PRODUTOS">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:11:24 UTC</createdTime>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<engineerTo>
+<item key="A3FDE204-BE85-98D9-AB24-E9A97149C743" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id" id="705465EF-4783-6C5D-53DB-59E32B6A5769">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:14:07 UTC</createdTime>
+<generatorID>DD3FD079-5A1D-77F4-6BBB-E9243FBB0F57</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<engineerTo>
+<item key="A3FDE204-BE85-98D9-AB24-E9A97149C743" value="true"/>
+</engineerTo>
+<referedAttribute>DE2E0850-0912-9A2E-4CAC-1ADC1051E8C0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_produtos" id="AE33DEC7-0F1A-7905-15D2-35BA865A36D9">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:14:13 UTC</createdTime>
+<generatorID>B4376A2D-6C0E-9A54-34ED-DD56826A6D8B</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<engineerTo>
+<item key="A3FDE204-BE85-98D9-AB24-E9A97149C743" value="true"/>
+</engineerTo>
+<referedAttribute>2BD8E90F-6F0A-2B28-8E81-6B0B0747E7F2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="2CC29C60-4DBD-B91E-169E-A1A0CC88E50F" name="CLIENTES_PRODUTOS PK">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:13:40 UTC</createdTime>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="A3FDE204-BE85-98D9-AB24-E9A97149C743" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>705465EF-4783-6C5D-53DB-59E32B6A5769</attributeRef>
+<attributeRef>AE33DEC7-0F1A-7905-15D2-35BA865A36D9</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

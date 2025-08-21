@@ -1,0 +1,61 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5DD3B1A8-1E67-F15A-7DCA-95195DD9856B" name="CLIENTES">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>FB499F85-4CE9-E999-BB7F-E660CD8A9730</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="FE84E2A7-FA00-C775-03F4-28A3A5F74C9D">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>DE2E0850-0912-9A2E-4CAC-1ADC1051E8C0</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nome" id="4DA773DE-1393-209E-CC31-4DEC10545DF1">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>85EAB0D4-A572-ACA7-720F-831F458D7BCC</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="imagem" id="E713E3CC-F08C-1BD4-CDEE-F624821B32DC">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:29:19 UTC</createdTime>
+<generatorID>A276EFD4-9F53-E2D0-648E-36A7932A9229</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT029</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A984D7DE-2DB2-F45D-1AB7-F253C6B3C73F" name="CLIENTES_PK">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>6C1C1025-EB35-7470-2DDF-616AC6C4F4A6</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FE84E2A7-FA00-C775-03F4-28A3A5F74C9D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

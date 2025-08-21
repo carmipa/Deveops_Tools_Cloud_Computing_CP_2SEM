@@ -1,0 +1,79 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9A09522B-1C0F-BBDC-0C3F-9940E9608877" name="CLIENTES_PRODUTOS">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>8BFB3FFC-6350-68A3-CB1E-98A7055B78CF</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CLIENTES_id" id="A768339A-1DE4-E63C-0950-C8D02EB82899">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>705465EF-4783-6C5D-53DB-59E32B6A5769</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="98879478-413D-2B04-1DFB-B1FFB6542725" referredColumn="FE84E2A7-FA00-C775-03F4-28A3A5F74C9D"/>
+</associations>
+</Column>
+<Column name="PRODUTOS_id_produtos" id="9C8AF738-98CA-B3CB-83DB-CD8333AD572D">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>AE33DEC7-0F1A-7905-15D2-35BA865A36D9</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5C0E7FD7-FFF1-F1F9-4E9C-97577401EDBA" referredColumn="6825B8FC-EF21-7AB8-909D-7D68F05205FB"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="22B18596-48D1-EBB6-3994-0041CAE720E0" name="CLIENTES_PRODUTOS_PK">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>2CC29C60-4DBD-B91E-169E-A1A0CC88E50F</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A768339A-1DE4-E63C-0950-C8D02EB82899"/>
+<colUsage columnID="9C8AF738-98CA-B3CB-83DB-CD8333AD572D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A17FECD2-40BE-F641-DC3C-268E2BA8AFD3" name="CLIENTES_PRODUTOS_CLIENTES_FK">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>DD3FD079-5A1D-77F4-6BBB-E9243FBB0F57</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A768339A-1DE4-E63C-0950-C8D02EB82899"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="677CF380-411A-EC58-2C6D-7491B0716F34" name="CLIENTES_PRODUTOS_PRODUTOS_FK">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>B4376A2D-6C0E-9A54-34ED-DD56826A6D8B</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9C8AF738-98CA-B3CB-83DB-CD8333AD572D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

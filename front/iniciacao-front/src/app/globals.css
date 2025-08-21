@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  /* Aqui definimos as cores. O Tailwind v4 vai transformar:
+    --color-brand-primary  -> em classes como .bg-brand-primary, .text-brand-primary, etc.
+    --color-brand-dark     -> em classes como .bg-brand-dark, etc.
+    --color-brand-light    -> em classes como .bg-brand-light, etc.
+  */
+  --color-brand-primary: #007BFF;
+  --color-brand-dark: #0d285b;
+  --color-brand-light: #f0f7ff;
+}
+
+@layer base {
+  body {
+    background-color: #f9fafb;
+    color: #111827;
+  }
+}

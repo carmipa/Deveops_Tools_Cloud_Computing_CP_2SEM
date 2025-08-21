@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="FB66CD64-E24E-CBAD-23FD-CF58C7A7D797" name="PRODUTOS">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:09:08 UTC</createdTime>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<engineerTo>
+<item key="A3FDE204-BE85-98D9-AB24-E9A97149C743" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_produtos" id="2BD8E90F-6F0A-2B28-8E81-6B0B0747E7F2">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:09:16 UTC</createdTime>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<engineerTo>
+<item key="A3FDE204-BE85-98D9-AB24-E9A97149C743" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nome" id="17C2F2ED-1B83-A50F-EBBB-A217E2B063E9">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:09:29 UTC</createdTime>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<engineerTo>
+<item key="A3FDE204-BE85-98D9-AB24-E9A97149C743" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo" id="E7442EA0-57C9-48DD-3955-8AA577A37E9A">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:10:06 UTC</createdTime>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<engineerTo>
+<item key="A3FDE204-BE85-98D9-AB24-E9A97149C743" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="imagem" id="2B8B48ED-9464-8DB3-AF46-AD80DEBBD693">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:12:48 UTC</createdTime>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<engineerTo>
+<item key="A3FDE204-BE85-98D9-AB24-E9A97149C743" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT029</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F08FBC0C-3A3B-0BDF-3DF9-5B35472A9745" name="PRODUTOS PK">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:13:40 UTC</createdTime>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="A3FDE204-BE85-98D9-AB24-E9A97149C743" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2BD8E90F-6F0A-2B28-8E81-6B0B0747E7F2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

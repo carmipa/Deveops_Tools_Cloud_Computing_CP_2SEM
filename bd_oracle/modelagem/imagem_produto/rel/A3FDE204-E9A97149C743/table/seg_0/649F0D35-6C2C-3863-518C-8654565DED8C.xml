@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="649F0D35-6C2C-3863-518C-8654565DED8C" name="PRODUTOS">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>FB66CD64-E24E-CBAD-23FD-CF58C7A7D797</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_produtos" id="6825B8FC-EF21-7AB8-909D-7D68F05205FB">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>2BD8E90F-6F0A-2B28-8E81-6B0B0747E7F2</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nome" id="52DEA21C-9381-F51E-39F8-46BF0DF61791">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>17C2F2ED-1B83-A50F-EBBB-A217E2B063E9</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo" id="714FA07C-96ED-D453-47D9-8F9B23DE0C6B">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>E7442EA0-57C9-48DD-3955-8AA577A37E9A</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="imagem" id="E9DF0EFD-C618-D890-4746-2BA32E054093">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>2B8B48ED-9464-8DB3-AF46-AD80DEBBD693</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT029</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A9CFA64B-08D7-ABD1-F102-8B99FCC7E38C" name="PRODUTOS_PK">
+<createdBy>paulo</createdBy>
+<createdTime>2025-06-14 09:17:03 UTC</createdTime>
+<generatorID>F08FBC0C-3A3B-0BDF-3DF9-5B35472A9745</generatorID>
+<ownerDesignName>imagem_produto</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6825B8FC-EF21-7AB8-909D-7D68F05205FB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

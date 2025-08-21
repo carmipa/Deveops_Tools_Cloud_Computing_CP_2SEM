@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.logical.LogicalDesign>
+   <object objectType="Entity" objectID="8BFB3FFC-6350-68A3-CB1E-98A7055B78CF" name="CLIENTES_PRODUTOS" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="1FC263BA-A0E2-D701-13EA-C7DDD362DEF0" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="FB499F85-4CE9-E999-BB7F-E660CD8A9730" name="CLIENTES" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="1FC263BA-A0E2-D701-13EA-C7DDD362DEF0" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="FB66CD64-E24E-CBAD-23FD-CF58C7A7D797" name="PRODUTOS" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="1FC263BA-A0E2-D701-13EA-C7DDD362DEF0" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Relation" objectID="B4376A2D-6C0E-9A54-34ED-DD56826A6D8B" name="Relation_7" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Relation" propertyParentId="1FC263BA-A0E2-D701-13EA-C7DDD362DEF0" propertySourceId="FB66CD64-E24E-CBAD-23FD-CF58C7A7D797" propertyTargetId="8BFB3FFC-6350-68A3-CB1E-98A7055B78CF"/>
+   <object objectType="Relation" objectID="DD3FD079-5A1D-77F4-6BBB-E9243FBB0F57" name="Relation_6" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Relation" propertyParentId="1FC263BA-A0E2-D701-13EA-C7DDD362DEF0" propertySourceId="FB499F85-4CE9-E999-BB7F-E660CD8A9730" propertyTargetId="8BFB3FFC-6350-68A3-CB1E-98A7055B78CF"/>
+</oracle.dbtools.crest.model.design.logical.LogicalDesign>
