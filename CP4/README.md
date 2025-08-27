@@ -5,6 +5,8 @@
    - **Journey Tiago Lopes Ferreira** - RM556071 
    - **Paulo André Carminati** - RM557881
 
+# link do video - explição: https://youtu.be/NZcLLW7RUss
+
 **Repositório no GitHub:** [CP4 Mobile](https://github.com/carmipa/Deveops_Tools_Cloud_Computing_CP_2SEM)
 
 ## 🔹 Modelo do Banco (ACR + ACI + Docker)
